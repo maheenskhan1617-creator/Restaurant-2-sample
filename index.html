@@ -1,0 +1,1814 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FORNO AVENUE | Fresh From Our Oven — Italian Pizzeria Dubai</title>
+
+  <!-- Google Fonts: Playfair Display, Cormorant Garamond & Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            tomato: {
+              light: '#D9433E',
+              DEFAULT: '#B92B27',
+              dark: '#96201D',
+            },
+            cream: {
+              DEFAULT: '#FAF5EE',
+              warm: '#F3ECE1',
+              pure: '#FFFFFF',
+            },
+            olive: {
+              light: '#647C33',
+              DEFAULT: '#4A5D23',
+              dark: '#37461A',
+            },
+            charcoal: {
+              light: '#3A3A3A',
+              DEFAULT: '#1F1F1F',
+              deep: '#141414',
+            },
+            taupe: '#E6DCD0',
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Montserrat"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            rustic: '0 18px 40px -15px rgba(31, 31, 31, 0.14)',
+            card: '0 8px 26px -12px rgba(31, 31, 31, 0.1)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF5EE;
+      color: #1F1F1F;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Subtle custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F3ECE1;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #B92B27;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #96201D;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Consistent image aspect ratios with smooth hover zoom */
+    .food-img-wrap {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background-color: #F3ECE1;
+    }
+    .food-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .group:hover .food-img-wrap img {
+      transform: scale(1.06);
+    }
+
+    /* Rustic Italian divider */
+    .italian-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+    .italian-divider::before,
+    .italian-divider::after {
+      content: '';
+      height: 1px;
+      width: 52px;
+      background-color: #B92B27;
+      opacity: 0.45;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-tomato selection:text-white">
+
+  <!-- =========================================================
+       TOP ANNOUNCEMENT BAR
+  ========================================================== -->
+  <div class="bg-charcoal text-cream text-[11px] sm:text-xs py-2.5 px-4 text-center tracking-[0.12em] uppercase font-medium">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+      <span class="text-amber-300 font-semibold">✦ Free Delivery on Orders AED 120+</span>
+      <span class="hidden sm:inline text-white/30">|</span>
+      <span>Half-and-Half Pizzas Available</span>
+      <span class="hidden sm:inline text-white/30">|</span>
+      <span class="text-white/90">Family Pizza Feast — AED 129</span>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       STICKY NAVIGATION BAR
+  ========================================================== -->
+  <header class="sticky top-0 z-40 bg-cream-pure/95 backdrop-blur-md border-b border-taupe">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Custom Italian Wood-Fired Oven SVG Logo -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-12 h-12 rounded-2xl bg-cream border border-tomato/30 flex items-center justify-center shadow-sm group-hover:border-tomato transition-colors">
+            <svg viewBox="0 0 48 48" class="w-9 h-9" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Forno Avenue Wood-Fired Oven Emblem">
+              <!-- Outer Brick Oven Arch -->
+              <path d="M9 36V23C9 14.7157 15.7157 8 24 8C32.2843 8 39 14.7157 39 23V36" stroke="#1F1F1F" stroke-width="2.2" stroke-linecap="round"/>
+              <!-- Inner Hearth Arch -->
+              <path d="M15 36V25C15 20.0294 19.0294 16 24 16C28.9706 16 33 20.0294 33 25V36" fill="#1F1F1F"/>
+              <!-- Warm Flame -->
+              <path d="M24 20.5C24 20.5 28 24 28 27.5C28 29.7091 26.2091 31.5 24 31.5C21.7909 31.5 20 29.7091 20 27.5C20 24 24 20.5 24 20.5Z" fill="#B92B27"/>
+              <path d="M24 24.5C24 24.5 26 26.3 26 28.2C26 29.3046 25.1046 30.2 24 30.2C22.8954 30.2 22 29.3046 22 28.2C22 26.3 24 24.5 24 24.5Z" fill="#F59E0B"/>
+              <!-- Oven Ledge -->
+              <path d="M6 36H42" stroke="#B92B27" stroke-width="2.4" stroke-linecap="round"/>
+              <!-- Minimal Pizza Peel -->
+              <path d="M12 40H36" stroke="#4A5D23" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="leading-none">
+            <span class="block font-display text-xl sm:text-2xl font-bold tracking-[0.06em] text-charcoal uppercase">Forno Avenue</span>
+            <span class="block text-[9px] sm:text-[10px] tracking-[0.24em] uppercase text-tomato font-semibold mt-1">Fresh From Our Oven</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-xs font-semibold uppercase tracking-[0.14em] text-charcoal-light">
+          <a href="#menu" class="hover:text-tomato transition-colors">Menu</a>
+          <a href="#deals" class="hover:text-tomato transition-colors">Special Deals</a>
+          <a href="#best-sellers" class="hover:text-tomato transition-colors">Best Sellers</a>
+          <a href="#about" class="hover:text-tomato transition-colors">About</a>
+          <a href="#contact" class="hover:text-tomato transition-colors">Contact</a>
+        </nav>
+
+        <!-- Actions: Cart + Mobile Menu Toggle -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button
+            onclick="openCart()"
+            class="relative inline-flex items-center gap-2 bg-tomato hover:bg-tomato-dark text-white px-4 sm:px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider shadow-card transition-all active:scale-95"
+            aria-label="Open Cart"
+          >
+            <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+            <span class="hidden sm:inline">Cart</span>
+            <span
+              id="cart-count-badge"
+              class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-charcoal text-white text-[10px] font-bold"
+            >0</span>
+          </button>
+
+          <button
+            onclick="toggleMobileMenu()"
+            class="lg:hidden p-2.5 rounded-full border border-taupe text-charcoal hover:border-tomato hover:text-tomato transition-colors"
+            aria-label="Toggle Menu"
+          >
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-taupe bg-cream-pure px-4 py-4 space-y-1.5">
+      <a href="#menu" onclick="toggleMobileMenu()" class="block py-2.5 px-4 rounded-xl text-xs font-semibold uppercase tracking-widest text-charcoal hover:bg-cream hover:text-tomato">Menu</a>
+      <a href="#deals" onclick="toggleMobileMenu()" class="block py-2.5 px-4 rounded-xl text-xs font-semibold uppercase tracking-widest text-charcoal hover:bg-cream hover:text-tomato">Special Deals</a>
+      <a href="#best-sellers" onclick="toggleMobileMenu()" class="block py-2.5 px-4 rounded-xl text-xs font-semibold uppercase tracking-widest text-charcoal hover:bg-cream hover:text-tomato">Best Sellers</a>
+      <a href="#about" onclick="toggleMobileMenu()" class="block py-2.5 px-4 rounded-xl text-xs font-semibold uppercase tracking-widest text-charcoal hover:bg-cream hover:text-tomato">About</a>
+      <a href="#contact" onclick="toggleMobileMenu()" class="block py-2.5 px-4 rounded-xl text-xs font-semibold uppercase tracking-widest text-charcoal hover:bg-cream hover:text-tomato">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION
+    ========================================================== -->
+    <section id="home" class="relative overflow-hidden bg-charcoal text-cream">
+      <!-- Authentic Wood-Fired Pizza Photography -->
+      <div class="absolute inset-0">
+        <img
+          src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1800&q=85"
+          alt="Fresh wood-fired Italian pizza at Forno Avenue"
+          class="w-full h-full object-cover opacity-45"
+          onerror="this.style.display='none'"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-charcoal-deep/95 via-charcoal/80 to-charcoal/40"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-olive/90 text-cream text-[11px] font-semibold uppercase tracking-[0.2em] mb-6 border border-white/15">
+              <i data-lucide="flame" class="w-3.5 h-3.5 text-amber-300"></i>
+              Authentic Wood-Fired Pizzeria &bull; Dubai
+            </span>
+
+            <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.06] tracking-tight mb-5">
+              Fresh From<br />
+              <span class="italic font-medium text-tomato-light">Our Oven</span>
+            </h1>
+
+            <p class="text-cream/85 text-sm sm:text-base leading-relaxed max-w-xl mx-auto lg:mx-0 mb-9 font-light">
+              Hand-stretched 48-hour fermented dough, imported San Marzano tomatoes, and blistered crusts baked at 450&deg;C. Delivered hot across Al Nahda and Dubai.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 mb-10">
+              <a
+                href="#menu"
+                class="inline-flex items-center gap-2.5 bg-tomato hover:bg-tomato-dark text-white text-xs font-bold uppercase tracking-[0.18em] px-8 py-4 rounded-full shadow-rustic transition-all active:scale-95"
+              >
+                <span>Order Now</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a
+                href="#deals"
+                class="inline-flex items-center gap-2.5 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white border border-white/30 text-xs font-bold uppercase tracking-[0.18em] px-8 py-4 rounded-full transition-all"
+              >
+                <span>View Family Deals</span>
+              </a>
+            </div>
+
+            <div class="flex flex-wrap justify-center lg:justify-start items-center gap-x-6 gap-y-2 text-[11px] uppercase tracking-[0.16em] text-cream/80 font-medium">
+              <span class="inline-flex items-center gap-2">
+                <i data-lucide="clock" class="w-4 h-4 text-tomato-light"></i> 48h Slow Fermented Dough
+              </span>
+              <span class="inline-flex items-center gap-2">
+                <i data-lucide="pizza" class="w-4 h-4 text-tomato-light"></i> Half-and-Half Options
+              </span>
+              <span class="inline-flex items-center gap-2">
+                <i data-lucide="truck" class="w-4 h-4 text-tomato-light"></i> Free Delivery AED 120+
+              </span>
+            </div>
+          </div>
+
+          <!-- Hero Featured Card -->
+          <div class="lg:col-span-5 hidden lg:block">
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-white/15 bg-charcoal-deep">
+              <img
+                src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=85"
+                alt="Margherita Wood-Fired Pizza"
+                class="w-full h-[420px] object-cover"
+                onerror="handleImgError(this, 'Forno Avenue')"
+              />
+              <div class="p-5 bg-charcoal-deep/95 flex items-center justify-between gap-4">
+                <div>
+                  <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-amber-300 mb-0.5">Chef's Signature</p>
+                  <p class="font-display text-xl text-white">Classic Margherita</p>
+                  <p class="text-xs text-cream/70">San Marzano &bull; Fior di Latte &bull; Basil</p>
+                </div>
+                <button
+                  onclick="openCustomModal('pizza-margherita')"
+                  class="bg-tomato hover:bg-tomato-dark text-white text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-full transition-colors whitespace-nowrap"
+                >
+                  AED 35
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROMOTIONAL STRIP / BANNERS
+    ========================================================== -->
+    <section class="py-10 bg-cream-pure border-b border-taupe">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="flex items-center gap-4 p-5 rounded-2xl bg-cream border border-taupe">
+            <div class="w-12 h-12 rounded-2xl bg-tomato/10 text-tomato flex items-center justify-center flex-shrink-0">
+              <i data-lucide="truck" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="font-display text-lg font-semibold text-charcoal">Free Delivery Over AED 120</h3>
+              <p class="text-xs text-charcoal-light mt-0.5">Hot from our oven to Al Nahda &amp; nearby Dubai.</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4 p-5 rounded-2xl bg-cream border border-taupe">
+            <div class="w-12 h-12 rounded-2xl bg-olive/10 text-olive flex items-center justify-center flex-shrink-0">
+              <i data-lucide="split" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="font-display text-lg font-semibold text-charcoal">Half-and-Half Pizzas</h3>
+              <p class="text-xs text-charcoal-light mt-0.5">Can't pick one? Combine two signature flavors!</p>
+            </div>
+          </div>
+
+          <button
+            onclick="openCustomModal('deal-family')"
+            class="flex items-center gap-4 p-5 rounded-2xl bg-tomato text-white text-left hover:bg-tomato-dark transition-colors shadow-card"
+          >
+            <div class="w-12 h-12 rounded-2xl bg-white/15 flex items-center justify-center flex-shrink-0">
+              <i data-lucide="users" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="font-display text-lg font-semibold">Family Pizza Feast</h3>
+              <p class="text-xs text-white/90 mt-0.5">2 Large Pizzas + Sides + 2 Sodas — <strong>AED 129</strong></p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BEST SELLERS SHOWCASE
+    ========================================================== -->
+    <section id="best-sellers" class="py-16 sm:py-20 bg-cream border-b border-taupe">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-tomato block mb-1">Most Loved</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-charcoal">Best Sellers</h2>
+          </div>
+          <a href="#menu" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-olive hover:text-tomato transition-colors">
+            View Full Menu <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <div id="best-sellers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Populated via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SPECIAL DEALS & FAMILY BUNDLES
+    ========================================================== -->
+    <section id="deals" class="py-16 sm:py-22 bg-cream-warm border-b border-taupe">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-tomato block mb-1">Value Bundles</span>
+          <h2 class="font-display text-4xl sm:text-5xl font-bold text-charcoal">Special Deals &amp; Family Feasts</h2>
+          <div class="italian-divider my-3">
+            <i data-lucide="flame" class="w-4 h-4 text-tomato"></i>
+          </div>
+          <p class="text-sm text-charcoal-light">
+            Share authentic wood-fired Italian flavor with solo combos, duo meals, and generous family feasts.
+          </p>
+        </div>
+
+        <div id="deals-grid" class="grid grid-cols-1 md:grid-cols-3 gap-7">
+          <!-- Populated via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         INTERACTIVE FULL MENU SECTION
+    ========================================================== -->
+    <section id="menu" class="py-16 sm:py-24 bg-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-olive block mb-1">La Carta</span>
+          <h2 class="font-display text-4xl sm:text-5xl font-bold text-charcoal">Our Wood-Fired Menu</h2>
+          <div class="italian-divider my-3">
+            <i data-lucide="utensils" class="w-4 h-4 text-tomato"></i>
+          </div>
+          <p class="text-sm text-charcoal-light">
+            Choose from classic and signature pizzas, artisan sides, warm desserts, and Italian lemon sodas.
+          </p>
+        </div>
+
+        <!-- Category Filter Pills & Live Search -->
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-10">
+          <div id="category-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 lg:pb-0">
+            <!-- Populated via JS -->
+          </div>
+
+          <div class="relative w-full lg:w-72 flex-shrink-0">
+            <i data-lucide="search" class="w-4 h-4 text-charcoal-light/60 absolute left-4 top-1/2 -translate-y-1/2"></i>
+            <input
+              id="menu-search"
+              type="text"
+              placeholder="Search pizzas, sides, drinks..."
+              oninput="handleSearch(this.value)"
+              class="w-full pl-10 pr-4 py-2.5 rounded-full bg-cream-pure border border-taupe text-xs text-charcoal placeholder:text-charcoal-light/60 focus:outline-none focus:border-tomato transition-colors"
+            />
+          </div>
+        </div>
+
+        <!-- Menu Grid -->
+        <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+          <!-- Populated via JS -->
+        </div>
+
+        <!-- Empty Search State -->
+        <div id="menu-empty" class="hidden text-center py-16">
+          <p class="font-display text-2xl text-charcoal mb-2">No dishes found</p>
+          <p class="text-sm text-charcoal-light mb-5">Try a different search term or explore all categories.</p>
+          <button
+            onclick="resetFilters()"
+            class="text-xs font-bold uppercase tracking-widest text-tomato border-b border-tomato pb-1 hover:text-charcoal hover:border-charcoal"
+          >
+            Show All Menu Items
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT US SECTION
+    ========================================================== -->
+    <section id="about" class="py-16 sm:py-24 bg-cream-pure border-y border-taupe">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6">
+            <div class="grid grid-cols-2 gap-4">
+              <div class="rounded-3xl overflow-hidden shadow-card mt-8">
+                <img
+                  src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=700&q=80"
+                  alt="Warm Italian pizzeria atmosphere"
+                  class="w-full h-64 sm:h-80 object-cover"
+                  onerror="handleImgError(this, 'Forno Avenue')"
+                />
+              </div>
+              <div class="rounded-3xl overflow-hidden shadow-card">
+                <img
+                  src="https://images.unsplash.com/photo-1595854341625-f33ee10dbf94?auto=format&fit=crop&w=700&q=80"
+                  alt="Fresh wood-fired pizza crust"
+                  class="w-full h-64 sm:h-80 object-cover"
+                  onerror="handleImgError(this, 'Wood-Fired Oven')"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-tomato block mb-2">Our Story</span>
+            <h2 class="font-display text-4xl sm:text-5xl font-bold text-charcoal leading-tight mb-5">
+              Old-World Craft Meets Modern Dubai Dining
+            </h2>
+            <p class="text-sm text-charcoal-light leading-relaxed mb-4">
+              At <strong class="text-charcoal font-semibold">Forno Avenue</strong>, every pizza begins 48 hours before it touches the flame. Our artisan dough is naturally leavened with Italian Tipo 00 flour for a light, airy, blistered crust that is crisp outside and tender inside.
+            </p>
+            <p class="text-sm text-charcoal-light leading-relaxed mb-8">
+              We crush sun-ripened San Marzano tomatoes by hand, top each pie with creamy fior di latte mozzarella, and bake at 450&deg;C inside our brick hearth — bringing true Neapolitan warmth straight to your table in Al Nahda, Dubai.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="p-4 rounded-2xl bg-cream border border-taupe">
+                <i data-lucide="clock" class="w-5 h-5 text-tomato mb-2"></i>
+                <p class="font-display text-lg font-bold text-charcoal">48-Hour Dough</p>
+                <p class="text-[11px] text-charcoal-light">Light &amp; easy to digest</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-cream border border-taupe">
+                <i data-lucide="flame" class="w-5 h-5 text-tomato mb-2"></i>
+                <p class="font-display text-lg font-bold text-charcoal">450&deg;C Oven</p>
+                <p class="text-[11px] text-charcoal-light">Blistered wood-fired crust</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-cream border border-taupe">
+                <i data-lucide="leaf" class="w-5 h-5 text-olive mb-2"></i>
+                <p class="font-display text-lg font-bold text-charcoal">San Marzano</p>
+                <p class="text-[11px] text-charcoal-light">Imported Italian tomatoes</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         OPENING HOURS, DELIVERY & LOCATION
+    ========================================================== -->
+    <section id="contact" class="py-16 sm:py-22 bg-cream-warm">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-xl mx-auto mb-12">
+          <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-tomato block mb-1">Visit or Order</span>
+          <h2 class="font-display text-4xl font-bold text-charcoal">Hours, Delivery &amp; Location</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Opening Hours -->
+          <div class="bg-cream-pure p-7 rounded-3xl border border-taupe shadow-card">
+            <div class="w-12 h-12 rounded-2xl bg-tomato/10 text-tomato flex items-center justify-center mb-4">
+              <i data-lucide="clock" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-charcoal mb-3">Opening Hours</h3>
+            <ul class="space-y-2.5 text-sm text-charcoal-light">
+              <li class="flex justify-between border-b border-taupe/70 pb-2">
+                <span>Sun – Thu</span>
+                <strong class="text-charcoal font-semibold">11:30 AM – 11:30 PM</strong>
+              </li>
+              <li class="flex justify-between">
+                <span>Fri – Sat</span>
+                <strong class="text-charcoal font-semibold">11:30 AM – 1:00 AM</strong>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Delivery & Pickup -->
+          <div class="bg-cream-pure p-7 rounded-3xl border border-taupe shadow-card">
+            <div class="w-12 h-12 rounded-2xl bg-olive/10 text-olive flex items-center justify-center mb-4">
+              <i data-lucide="truck" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-charcoal mb-3">Delivery &amp; Pickup</h3>
+            <ul class="space-y-2.5 text-sm text-charcoal-light">
+              <li class="flex justify-between border-b border-taupe/70 pb-2">
+                <span>Standard Delivery</span>
+                <strong class="text-charcoal font-semibold">AED 10</strong>
+              </li>
+              <li class="flex justify-between border-b border-taupe/70 pb-2">
+                <span>Free Delivery Over</span>
+                <strong class="text-olive font-bold">AED 120</strong>
+              </li>
+              <li class="flex justify-between">
+                <span>Pickup from Oven</span>
+                <strong class="text-charcoal font-semibold">Free (15–20 mins)</strong>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Location -->
+          <div class="bg-cream-pure p-7 rounded-3xl border border-taupe shadow-card flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-tomato/10 text-tomato flex items-center justify-center mb-4">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-display text-2xl font-bold text-charcoal mb-2">Location (Demo)</h3>
+              <p class="text-sm text-charcoal-light leading-relaxed mb-2">
+                Al Nahda 2, Near Pond Park, Dubai, UAE<br />
+                <span class="text-xs text-charcoal-light/70">(Demo Address — Replace with your actual branch)</span>
+              </p>
+              <p class="text-xs text-charcoal-light mb-5">
+                WhatsApp (Demo): <strong class="text-charcoal">+971 50 000 0000</strong>
+              </p>
+            </div>
+            <a
+              href="https://maps.google.com/?q=Al+Nahda+Pond+Park,Dubai,UAE"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 w-full bg-cream hover:bg-tomato hover:text-white text-charcoal border border-tomato/40 text-xs font-bold uppercase tracking-[0.16em] py-3 rounded-full transition-colors"
+            >
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              Open Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="bg-charcoal text-cream/85">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+        <div>
+          <span class="font-display text-2xl font-bold tracking-[0.06em] text-white uppercase">Forno Avenue</span>
+          <p class="text-xs uppercase tracking-[0.2em] text-tomato-light font-semibold mt-1 mb-3">Fresh From Our Oven</p>
+          <p class="text-xs leading-relaxed text-cream/70 max-w-xs">
+            Authentic Italian wood-fired pizza, 48-hour fermented dough, crisp garlic bread, and family feasts in Al Nahda, Dubai.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-[11px] font-bold uppercase tracking-[0.2em] text-amber-300 mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="#home" class="hover:text-tomato-light transition-colors">Home</a></li>
+            <li><a href="#menu" class="hover:text-tomato-light transition-colors">Menu</a></li>
+            <li><a href="#deals" class="hover:text-tomato-light transition-colors">Special Deals</a></li>
+            <li><a href="#best-sellers" class="hover:text-tomato-light transition-colors">Best Sellers</a></li>
+            <li><a href="#about" class="hover:text-tomato-light transition-colors">About Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-[11px] font-bold uppercase tracking-[0.2em] text-amber-300 mb-4">Connect With Us</h4>
+          <div class="flex items-center gap-3 mb-4">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded-full border border-white/20 hover:border-tomato-light hover:text-tomato-light flex items-center justify-center transition-colors">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 rounded-full border border-white/20 hover:border-tomato-light hover:text-tomato-light flex items-center justify-center transition-colors">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </a>
+            <button onclick="openDirectWhatsApp()" aria-label="WhatsApp" class="w-9 h-9 rounded-full border border-white/20 hover:border-[#25D366] hover:text-[#25D366] flex items-center justify-center transition-colors">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <p class="text-[11px] text-cream/70">Demo WhatsApp: +971 50 000 0000 &bull; Currency: AED</p>
+          <p class="text-[11px] text-cream/70 mt-1">Al Nahda 2, Near Pond Park, Dubai (Demo Address)</p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-[11px] text-cream/55 gap-2">
+        <p>&copy; 2026 FORNO AVENUE (Demo Pizzeria). All rights reserved.</p>
+        <p>Demo Notice: Address and WhatsApp number are placeholders for demonstration.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING WHATSAPP BUTTON
+  ========================================================== -->
+  <button
+    onclick="openDirectWhatsApp()"
+    aria-label="Chat on WhatsApp"
+    class="fixed bottom-5 right-5 z-30 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1EB858] text-white shadow-xl flex items-center justify-center transition-transform hover:scale-105 active:scale-95"
+    title="Chat with Forno Avenue on WhatsApp (Demo)"
+  >
+    <i data-lucide="message-circle" class="w-7 h-7"></i>
+  </button>
+
+  <!-- =========================================================
+       TOAST NOTIFICATION
+  ========================================================== -->
+  <div id="toast" class="fixed bottom-24 sm:bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
+    <div class="bg-charcoal text-white px-5 py-3 rounded-full shadow-2xl border border-tomato/50 flex items-center gap-2.5 text-xs font-medium">
+      <i data-lucide="check-circle-2" class="w-4 h-4 text-amber-300"></i>
+      <span id="toast-message">Added to your cart</span>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       SLIDE-OVER SHOPPING CART DRAWER
+  ========================================================== -->
+  <div id="cart-backdrop" onclick="closeCart()" class="fixed inset-0 bg-charcoal/55 backdrop-blur-xs z-50 hidden"></div>
+
+  <aside
+    id="cart-drawer"
+    class="fixed top-0 right-0 h-full w-full max-w-md bg-cream-pure z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col border-l border-taupe"
+    aria-label="Shopping Cart"
+  >
+    <div class="p-5 bg-charcoal text-white flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <i data-lucide="shopping-bag" class="w-5 h-5 text-tomato-light"></i>
+        <h3 class="font-display text-2xl">Your Order</h3>
+      </div>
+      <button onclick="closeCart()" class="p-2 rounded-full hover:bg-white/10 text-cream/80 hover:text-white transition-colors" aria-label="Close Cart">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Free Delivery Progress Bar -->
+    <div id="delivery-progress-wrap" class="bg-cream px-5 py-3 border-b border-taupe text-xs">
+      <p id="delivery-progress-text" class="text-charcoal font-medium mb-1.5"></p>
+      <div class="w-full h-1.5 bg-taupe rounded-full overflow-hidden">
+        <div id="delivery-progress-bar" class="h-full bg-olive transition-all duration-300" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <!-- Cart Items -->
+    <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-4"></div>
+
+    <!-- Cart Footer -->
+    <div id="cart-footer" class="p-5 bg-cream border-t border-taupe space-y-3">
+      <div class="space-y-1.5 text-sm">
+        <div class="flex justify-between text-charcoal-light">
+          <span>Subtotal</span>
+          <span id="cart-subtotal" class="font-semibold text-charcoal">AED 0</span>
+        </div>
+        <div class="flex justify-between text-charcoal-light">
+          <span>Est. Delivery Fee</span>
+          <span id="cart-delivery-fee" class="font-semibold text-charcoal">AED 10</span>
+        </div>
+        <div class="flex justify-between font-display text-xl text-charcoal pt-2 border-t border-taupe">
+          <span>Grand Total</span>
+          <span id="cart-total" class="text-tomato font-bold">AED 0</span>
+        </div>
+      </div>
+      <button
+        onclick="openCheckoutModal()"
+        class="w-full bg-[#25D366] hover:bg-[#1EB858] text-white text-xs font-bold uppercase tracking-[0.16em] py-4 rounded-full shadow-lg flex items-center justify-center gap-2 transition-all active:scale-95"
+      >
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        Order on WhatsApp
+      </button>
+      <button onclick="clearCart()" class="w-full text-[11px] text-charcoal-light hover:text-tomato underline underline-offset-4">
+        Clear Cart
+      </button>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       PIZZA & DEAL CUSTOMIZATION MODAL
+  ========================================================== -->
+  <div id="custom-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/60 backdrop-blur-xs overflow-y-auto">
+    <div class="bg-cream-pure w-full max-w-lg rounded-3xl shadow-2xl border border-taupe overflow-hidden my-6">
+      <div class="flex items-center justify-between px-6 py-4 bg-charcoal text-white">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-amber-300">Customize Your Order</span>
+          <h3 id="custom-modal-title" class="font-display text-2xl leading-tight">Pizza Name</h3>
+        </div>
+        <button onclick="closeCustomModal()" class="p-2 rounded-full hover:bg-white/10 text-cream/80 hover:text-white" aria-label="Close">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-5 max-h-[65vh] overflow-y-auto">
+        <!-- Pizza Size -->
+        <div id="size-section">
+          <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-charcoal mb-2">Pizza Size</p>
+          <div class="grid grid-cols-3 gap-2.5">
+            <label class="cursor-pointer">
+              <input type="radio" name="pizzaSize" value="Small (9&quot;)" data-price="-5" onchange="recalcModalPrice()" class="peer sr-only" />
+              <div class="p-3 rounded-2xl border border-taupe text-center bg-cream peer-checked:bg-tomato peer-checked:text-white peer-checked:border-tomato transition-all">
+                <span class="block text-xs font-bold">Small</span>
+                <span class="block text-[10px] opacity-80 mt-0.5">-AED 5</span>
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="pizzaSize" value="Medium (12&quot;)" data-price="0" checked onchange="recalcModalPrice()" class="peer sr-only" />
+              <div class="p-3 rounded-2xl border border-taupe text-center bg-cream peer-checked:bg-tomato peer-checked:text-white peer-checked:border-tomato transition-all">
+                <span class="block text-xs font-bold">Medium</span>
+                <span class="block text-[10px] opacity-80 mt-0.5">Standard</span>
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="pizzaSize" value="Large (15&quot;)" data-price="12" onchange="recalcModalPrice()" class="peer sr-only" />
+              <div class="p-3 rounded-2xl border border-taupe text-center bg-cream peer-checked:bg-tomato peer-checked:text-white peer-checked:border-tomato transition-all">
+                <span class="block text-xs font-bold">Large</span>
+                <span class="block text-[10px] opacity-80 mt-0.5">+AED 12</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Crust Selection -->
+        <div id="crust-section">
+          <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-charcoal mb-2">Crust Selection</p>
+          <div class="space-y-2">
+            <label class="flex items-center justify-between p-3 rounded-xl bg-cream border border-taupe cursor-pointer hover:border-tomato">
+              <div class="flex items-center gap-2.5">
+                <input type="radio" name="crust" value="Classic Hand-Tossed" data-price="0" checked onchange="recalcModalPrice()" class="accent-[#B92B27]" />
+                <span class="text-xs font-medium text-charcoal">Classic Hand-Tossed</span>
+              </div>
+              <span class="text-[11px] text-charcoal-light">Included</span>
+            </label>
+            <label class="flex items-center justify-between p-3 rounded-xl bg-cream border border-taupe cursor-pointer hover:border-tomato">
+              <div class="flex items-center gap-2.5">
+                <input type="radio" name="crust" value="Thin & Crispy" data-price="0" onchange="recalcModalPrice()" class="accent-[#B92B27]" />
+                <span class="text-xs font-medium text-charcoal">Thin &amp; Crispy</span>
+              </div>
+              <span class="text-[11px] text-charcoal-light">Included</span>
+            </label>
+            <label class="flex items-center justify-between p-3 rounded-xl bg-cream border border-taupe cursor-pointer hover:border-tomato">
+              <div class="flex items-center gap-2.5">
+                <input type="radio" name="crust" value="Cheese Burst" data-price="10" onchange="recalcModalPrice()" class="accent-[#B92B27]" />
+                <span class="text-xs font-medium text-charcoal">Cheese Burst</span>
+              </div>
+              <span class="text-[11px] font-bold text-tomato">+AED 10</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Extra Cheese Toggle -->
+        <div id="cheese-section">
+          <label class="flex items-center justify-between p-3 rounded-xl bg-cream border border-taupe cursor-pointer hover:border-tomato">
+            <div class="flex items-center gap-2.5">
+              <input id="extra-cheese-chk" type="checkbox" data-price="6" onchange="recalcModalPrice()" class="accent-[#B92B27]" />
+              <span class="text-xs font-semibold text-charcoal">Extra Fior di Latte Cheese</span>
+            </div>
+            <span class="text-[11px] font-bold text-tomato">+AED 6</span>
+          </label>
+        </div>
+
+        <!-- Half-and-Half Pizza Option -->
+        <div id="half-section">
+          <label class="flex items-center justify-between p-3 rounded-xl bg-olive/10 border border-olive/30 cursor-pointer">
+            <div class="flex items-center gap-2.5">
+              <input id="half-toggle-chk" type="checkbox" onchange="toggleHalfSelect()" class="accent-[#4A5D23]" />
+              <span class="text-xs font-semibold text-olive-dark">Make it Half-and-Half Pizza</span>
+            </div>
+            <span class="text-[10px] font-bold uppercase tracking-wider text-olive">Free Swap</span>
+          </label>
+          <div id="half-select-wrap" class="hidden mt-2.5">
+            <label for="half-flavor-select" class="block text-[10px] font-bold uppercase tracking-widest text-charcoal-light mb-1">Choose 2nd Half Flavor</label>
+            <select id="half-flavor-select" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-taupe text-xs text-charcoal focus:outline-none focus:border-olive">
+              <!-- Populated dynamically with pizzas -->
+            </select>
+          </div>
+        </div>
+
+        <!-- Extra Toppings -->
+        <div id="toppings-section">
+          <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-charcoal mb-2">Extra Toppings</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-cream border border-taupe cursor-pointer hover:border-tomato">
+              <div class="flex items-center gap-2"><input type="checkbox" name="topping" value="Pepperoni" data-price="7" onchange="recalcModalPrice()" class="accent-[#B92B27]" /><span class="text-xs">Pepperoni</span></div>
+              <span class="text-[11px] font-semibold text-tomato">+AED 7</span>
+            </label>
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-cream border border-taupe cursor-pointer hover:border-tomato">
+              <div class="flex items-center gap-2"><input type="checkbox" name="topping" value="Mushrooms" data-price="5" onchange="recalcModalPrice()" class="accent-[#B92B27]" /><span class="text-xs">Mushrooms</span></div>
+              <span class="text-[11px] font-semibold text-tomato">+AED 5</span>
+            </label>
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-cream border border-taupe cursor-pointer hover:border-tomato">
+              <div class="flex items-center gap-2"><input type="checkbox" name="topping" value="Olives" data-price="4" onchange="recalcModalPrice()" class="accent-[#B92B27]" /><span class="text-xs">Olives</span></div>
+              <span class="text-[11px] font-semibold text-tomato">+AED 4</span>
+            </label>
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-cream border border-taupe cursor-pointer hover:border-tomato">
+              <div class="flex items-center gap-2"><input type="checkbox" name="topping" value="Jalapeños" data-price="4" onchange="recalcModalPrice()" class="accent-[#B92B27]" /><span class="text-xs">Jalapeños</span></div>
+              <span class="text-[11px] font-semibold text-tomato">+AED 4</span>
+            </label>
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-cream border border-taupe cursor-pointer hover:border-tomato">
+              <div class="flex items-center gap-2"><input type="checkbox" name="topping" value="Grilled Chicken" data-price="8" onchange="recalcModalPrice()" class="accent-[#B92B27]" /><span class="text-xs">Grilled Chicken</span></div>
+              <span class="text-[11px] font-semibold text-tomato">+AED 8</span>
+            </label>
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-cream border border-taupe cursor-pointer hover:border-tomato">
+              <div class="flex items-center gap-2"><input type="checkbox" name="topping" value="Fresh Basil" data-price="3" onchange="recalcModalPrice()" class="accent-[#B92B27]" /><span class="text-xs">Fresh Basil</span></div>
+              <span class="text-[11px] font-semibold text-tomato">+AED 3</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Optional Add-On Side / Drink -->
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-charcoal mb-2">Add-On Side / Drink (Optional)</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-cream border border-taupe cursor-pointer hover:border-olive">
+              <div class="flex items-center gap-2"><input type="checkbox" name="addon" value="Garlic Bread" data-price="18" onchange="recalcModalPrice()" class="accent-[#4A5D23]" /><span class="text-xs">Garlic Bread</span></div>
+              <span class="text-[11px] font-semibold text-olive">+AED 18</span>
+            </label>
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-cream border border-taupe cursor-pointer hover:border-olive">
+              <div class="flex items-center gap-2"><input type="checkbox" name="addon" value="Cheesy Breadsticks" data-price="22" onchange="recalcModalPrice()" class="accent-[#4A5D23]" /><span class="text-xs">Cheesy Breadsticks</span></div>
+              <span class="text-[11px] font-semibold text-olive">+AED 22</span>
+            </label>
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-cream border border-taupe cursor-pointer hover:border-olive">
+              <div class="flex items-center gap-2"><input type="checkbox" name="addon" value="Italian Lemon Soda" data-price="18" onchange="recalcModalPrice()" class="accent-[#4A5D23]" /><span class="text-xs">Lemon Soda</span></div>
+              <span class="text-[11px] font-semibold text-olive">+AED 18</span>
+            </label>
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-cream border border-taupe cursor-pointer hover:border-olive">
+              <div class="flex items-center gap-2"><input type="checkbox" name="addon" value="Chocolate Brownie" data-price="20" onchange="recalcModalPrice()" class="accent-[#4A5D23]" /><span class="text-xs">Brownie</span></div>
+              <span class="text-[11px] font-semibold text-olive">+AED 20</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Kitchen Notes -->
+        <div>
+          <label for="kitchen-notes" class="block text-[11px] font-bold uppercase tracking-[0.16em] text-charcoal mb-1.5">Special Kitchen Notes (Optional)</label>
+          <textarea id="kitchen-notes" rows="2" placeholder="e.g., Well-done crust, extra oregano, no onions..." class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-taupe text-xs text-charcoal focus:outline-none focus:border-tomato"></textarea>
+        </div>
+      </div>
+
+      <!-- Footer Add to Cart -->
+      <div class="p-5 bg-cream border-t border-taupe flex items-center gap-3">
+        <div class="inline-flex items-center rounded-full bg-cream-pure border border-taupe">
+          <button type="button" onclick="adjustModalQty(-1)" class="w-9 h-10 flex items-center justify-center text-charcoal hover:text-tomato font-bold">-</button>
+          <span id="custom-modal-qty" class="w-7 text-center text-xs font-bold">1</span>
+          <button type="button" onclick="adjustModalQty(1)" class="w-9 h-10 flex items-center justify-center text-charcoal hover:text-tomato font-bold">+</button>
+        </div>
+        <button
+          onclick="confirmCustomAdd()"
+          class="flex-1 bg-tomato hover:bg-tomato-dark text-white text-xs font-bold uppercase tracking-[0.14em] py-3.5 rounded-full shadow-card transition-all active:scale-95"
+        >
+          Add to Cart — <span id="custom-modal-total">AED 0</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       WHATSAPP CHECKOUT MODAL
+  ========================================================== -->
+  <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/60 backdrop-blur-xs overflow-y-auto">
+    <div class="bg-cream-pure w-full max-w-lg rounded-3xl shadow-2xl border border-taupe overflow-hidden my-8">
+      <div class="flex items-center justify-between px-6 py-4 bg-charcoal text-white">
+        <div>
+          <h3 class="font-display text-2xl">WhatsApp Checkout</h3>
+          <p class="text-[11px] text-amber-300 font-medium">Demo Number: +971 50 000 0000 (DEMO)</p>
+        </div>
+        <button onclick="closeCheckoutModal()" class="p-2 rounded-full hover:bg-white/10 text-cream/80 hover:text-white" aria-label="Close">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form id="checkout-form" onsubmit="submitWhatsAppOrder(event)" class="p-6 space-y-4">
+        <div id="checkout-error" class="hidden p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs"></div>
+
+        <!-- Order Type Toggle -->
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-[0.16em] text-charcoal mb-2">Order Type *</label>
+          <div class="grid grid-cols-2 gap-3">
+            <label class="cursor-pointer">
+              <input type="radio" name="orderType" value="delivery" checked onchange="toggleOrderType(this.value)" class="peer sr-only" />
+              <div class="p-3 rounded-2xl border border-taupe bg-cream text-center text-charcoal-light peer-checked:bg-tomato peer-checked:text-white peer-checked:border-tomato transition-all">
+                <i data-lucide="truck" class="w-4 h-4 mx-auto mb-1"></i>
+                <span class="block text-xs font-bold uppercase tracking-wider">Delivery</span>
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="orderType" value="pickup" onchange="toggleOrderType(this.value)" class="peer sr-only" />
+              <div class="p-3 rounded-2xl border border-taupe bg-cream text-center text-charcoal-light peer-checked:bg-olive peer-checked:text-white peer-checked:border-olive transition-all">
+                <i data-lucide="shopping-bag" class="w-4 h-4 mx-auto mb-1"></i>
+                <span class="block text-xs font-bold uppercase tracking-wider">Pickup (Free)</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="cust-name" class="block text-[11px] font-bold uppercase tracking-[0.14em] text-charcoal mb-1">Customer Name *</label>
+            <input id="cust-name" type="text" required placeholder="e.g., Marco Rossi" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-taupe text-xs text-charcoal focus:outline-none focus:border-tomato" />
+          </div>
+          <div>
+            <label for="cust-phone" class="block text-[11px] font-bold uppercase tracking-[0.14em] text-charcoal mb-1">Mobile Number *</label>
+            <input id="cust-phone" type="tel" required placeholder="+971 50 123 4567" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-taupe text-xs text-charcoal focus:outline-none focus:border-tomato" />
+          </div>
+        </div>
+
+        <div id="delivery-address-field">
+          <label for="cust-address" class="block text-[11px] font-bold uppercase tracking-[0.14em] text-charcoal mb-1">Delivery Address (Dubai) *</label>
+          <textarea id="cust-address" rows="2" placeholder="Area, building name, villa/flat number..." class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-taupe text-xs text-charcoal focus:outline-none focus:border-tomato"></textarea>
+        </div>
+
+        <div>
+          <label for="cust-notes" class="block text-[11px] font-bold uppercase tracking-[0.14em] text-charcoal mb-1">Special Instructions (Optional)</label>
+          <input id="cust-notes" type="text" placeholder="e.g., Extra chili flakes, ring bell..." class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-taupe text-xs text-charcoal focus:outline-none focus:border-tomato" />
+        </div>
+
+        <!-- Live Order Summary -->
+        <div class="p-4 rounded-2xl bg-cream border border-taupe space-y-2 text-xs">
+          <p class="font-bold uppercase tracking-widest text-tomato text-[10px]">Live Order Preview</p>
+          <div id="checkout-summary-items" class="space-y-1 text-charcoal-light max-h-28 overflow-y-auto pr-1"></div>
+          <div class="pt-2 border-t border-taupe space-y-1">
+            <div class="flex justify-between text-charcoal-light">
+              <span>Subtotal</span>
+              <span id="checkout-subtotal" class="font-semibold text-charcoal">AED 0</span>
+            </div>
+            <div class="flex justify-between text-charcoal-light">
+              <span>Delivery Fee</span>
+              <span id="checkout-delivery-fee" class="font-semibold text-charcoal">AED 10</span>
+            </div>
+            <div class="flex justify-between font-display text-lg text-charcoal pt-1">
+              <span>Grand Total</span>
+              <span id="checkout-total" class="text-tomato font-bold">AED 0</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-[11px] text-charcoal-light text-center">
+          WhatsApp opens with your pre-filled order. Review and press <strong class="text-charcoal">Send</strong> in WhatsApp (orders are never sent automatically).
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <button
+            type="submit"
+            class="flex-1 bg-[#25D366] hover:bg-[#1EB858] text-white text-xs font-bold uppercase tracking-[0.14em] py-3.5 rounded-full shadow-lg flex items-center justify-center gap-2 transition-all active:scale-95"
+          >
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            Send Order on WhatsApp
+          </button>
+          <button
+            type="button"
+            onclick="copyOrderSummary()"
+            class="sm:w-auto px-5 py-3.5 rounded-full border border-charcoal/25 text-charcoal hover:bg-cream text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition-colors"
+          >
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            Copy
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT APPLICATION
+  ========================================================== -->
+  <script>
+    const CONFIG = {
+      businessName: 'FORNO AVENUE',
+      whatsappNumber: '971500000000', // Demo WhatsApp number
+      currency: 'AED',
+      deliveryFee: 10,
+      freeDeliveryThreshold: 120,
+    };
+
+    const CATEGORIES = ['All', 'Classic Pizza', 'Signature Pizza', 'Sides', 'Desserts', 'Drinks', 'Special Deals'];
+
+    const MENU_ITEMS = [
+      // CLASSIC PIZZA
+      {
+        id: 'pizza-margherita',
+        name: 'Margherita',
+        category: 'Classic Pizza',
+        type: 'pizza',
+        price: 35,
+        badges: ['Best Seller', 'Veg'],
+        description: 'San Marzano tomato sauce, fresh fior di latte mozzarella, basil, extra-virgin olive oil.',
+        image: 'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80',
+      },
+      {
+        id: 'pizza-pepperoni',
+        name: 'Pepperoni Pizza',
+        category: 'Classic Pizza',
+        type: 'pizza',
+        price: 45,
+        badges: ['Best Seller'],
+        description: 'Crispy beef pepperoni cups, mozzarella, rich tomato base, oregano.',
+        image: 'https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=800&q=80',
+      },
+      {
+        id: 'pizza-four-cheese',
+        name: 'Four Cheese Pizza',
+        category: 'Classic Pizza',
+        type: 'pizza',
+        price: 49,
+        badges: ['Veg'],
+        description: 'Mozzarella, gorgonzola, parmesan, and fontina with cracked black pepper.',
+        image: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80',
+      },
+      {
+        id: 'pizza-veggie',
+        name: 'Garden Veggie Pizza',
+        category: 'Classic Pizza',
+        type: 'pizza',
+        price: 39,
+        badges: ['Veg'],
+        description: 'Roasted bell peppers, red onions, black olives, mushrooms, sweet corn, mozzarella.',
+        image: 'https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=800&q=80',
+      },
+
+      // SIGNATURE PIZZA
+      {
+        id: 'pizza-bbq-chicken',
+        name: 'BBQ Chicken Pizza',
+        category: 'Signature Pizza',
+        type: 'pizza',
+        price: 48,
+        badges: ['Best Seller'],
+        description: 'Smoky grilled chicken, tangy BBQ drizzle, red onions, cilantro, mozzarella.',
+        image: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80',
+      },
+      {
+        id: 'pizza-truffle',
+        name: 'Truffle Mushroom Pizza',
+        category: 'Signature Pizza',
+        type: 'pizza',
+        price: 55,
+        badges: ['Veg'],
+        description: 'Wild sautéed mushrooms, creamy truffle white sauce, thyme, aged parmesan.',
+        image: 'https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=800&q=80',
+      },
+      {
+        id: 'pizza-spicy-beef',
+        name: 'Spicy Beef Pizza',
+        category: 'Signature Pizza',
+        type: 'pizza',
+        price: 52,
+        badges: ['Spicy', 'Best Seller'],
+        description: 'Spiced Italian beef ragu, fresh jalapeños, chili flakes, mozzarella, red onions.',
+        image: 'https://images.unsplash.com/photo-1595854341625-f33ee10dbf94?auto=format&fit=crop&w=800&q=80',
+      },
+      {
+        id: 'pizza-mediterranean',
+        name: 'Mediterranean Special',
+        category: 'Signature Pizza',
+        type: 'pizza',
+        price: 49,
+        badges: ['Veg'],
+        description: 'Sun-dried tomatoes, kalamata olives, feta, artichoke hearts, spinach, oregano.',
+        image: 'https://images.unsplash.com/photo-1548369937-47519962c11a?auto=format&fit=crop&w=800&q=80',
+      },
+
+      // SIDES
+      {
+        id: 'side-garlic-bread',
+        name: 'Garlic Bread',
+        category: 'Sides',
+        type: 'simple',
+        price: 18,
+        badges: ['Veg'],
+        description: 'Warm wood-fired bread brushed with roasted garlic herb butter and parsley.',
+        image: 'https://images.unsplash.com/photo-1619535860434-ba1d8fa12536?auto=format&fit=crop&w=800&q=80',
+      },
+      {
+        id: 'side-breadsticks',
+        name: 'Cheesy Breadsticks',
+        category: 'Sides',
+        type: 'simple',
+        price: 22,
+        badges: ['Veg', 'Best Seller'],
+        description: 'Golden dough strips baked with melted mozzarella and served with marinara dip.',
+        image: 'https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?auto=format&fit=crop&w=800&q=80',
+      },
+
+      // DESSERTS
+      {
+        id: 'dessert-brownie',
+        name: 'Chocolate Brownie',
+        category: 'Desserts',
+        type: 'simple',
+        price: 20,
+        badges: ['Veg'],
+        description: 'Rich fudgy dark chocolate brownie dusted with cocoa, served warm.',
+        image: 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80',
+      },
+
+      // DRINKS
+      {
+        id: 'drink-lemon-soda',
+        name: 'Italian Lemon Soda',
+        category: 'Drinks',
+        type: 'simple',
+        price: 18,
+        badges: ['Veg'],
+        description: 'Chilled sparkling citrus refresher with fresh Amalfi-style lemon and mint.',
+        image: 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80',
+      },
+
+      // SPECIAL DEALS
+      {
+        id: 'deal-one',
+        name: 'Pizza for One',
+        category: 'Special Deals',
+        type: 'deal',
+        price: 49,
+        badges: ['Deal'],
+        description: 'Any Classic Medium Pizza + Garlic Bread or Italian Lemon Soda.',
+        image: 'https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?auto=format&fit=crop&w=800&q=80',
+      },
+      {
+        id: 'deal-duo',
+        name: 'Pizza Duo',
+        category: 'Special Deals',
+        type: 'deal',
+        price: 85,
+        badges: ['Deal'],
+        description: 'Any 2 Classic Medium Pizzas + Cheesy Breadsticks.',
+        image: 'https://images.unsplash.com/photo-1588315029754-2dd089d39a1a?auto=format&fit=crop&w=800&q=80',
+      },
+      {
+        id: 'deal-family',
+        name: 'Family Pizza Feast',
+        category: 'Special Deals',
+        type: 'deal',
+        price: 129,
+        badges: ['Deal', 'Best Seller'],
+        description: '2 Large Pizzas + Garlic Bread + Cheesy Breadsticks + 2 Italian Lemon Sodas.',
+        image: 'https://images.unsplash.com/photo-1590947132387-155cc02f3212?auto=format&fit=crop&w=800&q=80',
+      },
+    ];
+
+    let cart = JSON.parse(localStorage.getItem('forno_avenue_cart') || '[]');
+    let activeCategory = 'All';
+    let searchQuery = '';
+    let currentOrderType = 'delivery';
+    let modalItem = null;
+    let modalQty = 1;
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderBestSellers();
+      renderDeals();
+      renderCategoryTabs();
+      renderMenu();
+      populateHalfSelect();
+      updateCartUI();
+      lucide.createIcons();
+    });
+
+    function handleImgError(img, label) {
+      img.onerror = null;
+      img.src = `https://placehold.co/800x600/FAF5EE/B92B27?text=${encodeURIComponent(label)}`;
+    }
+
+    function formatAED(amount) {
+      return `AED ${Number(amount).toFixed(2).replace(/\.00$/, '')}`;
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-4');
+      }, 2400);
+    }
+
+    function renderBadges(badges = []) {
+      return badges
+        .map((b) => {
+          if (b === 'Veg') return `<span class="px-2.5 py-0.5 rounded-full bg-olive text-white text-[10px] font-bold uppercase tracking-wider">Veg</span>`;
+          if (b === 'Spicy') return `<span class="px-2.5 py-0.5 rounded-full bg-red-700 text-white text-[10px] font-bold uppercase tracking-wider">Spicy</span>`;
+          if (b === 'Deal') return `<span class="px-2.5 py-0.5 rounded-full bg-amber-500 text-charcoal text-[10px] font-bold uppercase tracking-wider">Deal</span>`;
+          return `<span class="px-2.5 py-0.5 rounded-full bg-charcoal text-white text-[10px] font-bold uppercase tracking-wider">${b}</span>`;
+        })
+        .join('');
+    }
+
+    function populateHalfSelect() {
+      const pizzas = MENU_ITEMS.filter((i) => i.type === 'pizza');
+      document.getElementById('half-flavor-select').innerHTML = pizzas
+        .map((p) => `<option value="${p.name}">${p.name}</option>`)
+        .join('');
+    }
+
+    function renderBestSellers() {
+      const bestIds = ['pizza-margherita', 'pizza-pepperoni', 'pizza-spicy-beef', 'deal-family'];
+      const items = bestIds.map((id) => MENU_ITEMS.find((i) => i.id === id)).filter(Boolean);
+      document.getElementById('best-sellers-grid').innerHTML = items
+        .map(
+          (item) => `
+          <article class="group bg-cream-pure rounded-3xl overflow-hidden border border-taupe hover:border-tomato shadow-card transition-all flex flex-col">
+            <div class="relative food-img-wrap">
+              <img src="${item.image}" alt="${item.name}" loading="lazy" onerror="handleImgError(this, '${item.name}')" />
+              <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">${renderBadges(item.badges)}</div>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-display text-xl font-bold text-charcoal mb-1">${item.name}</h3>
+                <p class="text-xs text-charcoal-light line-clamp-2 mb-4">${item.description}</p>
+              </div>
+              <div class="flex items-center justify-between pt-3 border-t border-taupe">
+                <span class="font-display text-xl font-bold text-tomato">${formatAED(item.price)}</span>
+                <button
+                  onclick="openCustomModal('${item.id}')"
+                  class="bg-charcoal hover:bg-tomato text-white text-[11px] font-bold uppercase tracking-wider px-4 py-2 rounded-full transition-colors active:scale-95"
+                >
+                  Customize
+                </button>
+              </div>
+            </div>
+          </article>
+        `
+        )
+        .join('');
+    }
+
+    function renderDeals() {
+      const deals = MENU_ITEMS.filter((i) => i.category === 'Special Deals');
+      document.getElementById('deals-grid').innerHTML = deals
+        .map(
+          (item) => `
+          <article class="group bg-cream-pure rounded-3xl overflow-hidden border border-taupe hover:border-tomato shadow-card transition-all flex flex-col">
+            <div class="relative food-img-wrap">
+              <img src="${item.image}" alt="${item.name}" loading="lazy" onerror="handleImgError(this, '${item.name}')" />
+              <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">${renderBadges(item.badges)}</div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-display text-2xl font-bold text-charcoal mb-2">${item.name}</h3>
+                <p class="text-xs text-charcoal-light leading-relaxed mb-5">${item.description}</p>
+              </div>
+              <div class="flex items-center justify-between pt-4 border-t border-taupe">
+                <span class="font-display text-2xl font-bold text-tomato">${formatAED(item.price)}</span>
+                <button
+                  onclick="openCustomModal('${item.id}')"
+                  class="inline-flex items-center gap-1.5 bg-tomato hover:bg-tomato-dark text-white text-[11px] font-bold uppercase tracking-wider px-5 py-2.5 rounded-full transition-colors active:scale-95"
+                >
+                  <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                  Select Deal
+                </button>
+              </div>
+            </div>
+          </article>
+        `
+        )
+        .join('');
+    }
+
+    function renderCategoryTabs() {
+      document.getElementById('category-tabs').innerHTML = CATEGORIES.map((cat) => {
+        const active = cat === activeCategory;
+        return `
+          <button
+            onclick="selectCategory('${cat}')"
+            class="whitespace-nowrap px-5 py-2.5 rounded-full text-[11px] font-bold uppercase tracking-[0.12em] border transition-all ${
+              active
+                ? 'bg-tomato text-white border-tomato shadow-card'
+                : 'bg-cream-pure text-charcoal-light border-taupe hover:border-tomato hover:text-tomato'
+            }"
+          >
+            ${cat}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectCategory(cat) {
+      activeCategory = cat;
+      renderCategoryTabs();
+      renderMenu();
+    }
+
+    function handleSearch(val) {
+      searchQuery = val.trim().toLowerCase();
+      renderMenu();
+    }
+
+    function resetFilters() {
+      activeCategory = 'All';
+      searchQuery = '';
+      document.getElementById('menu-search').value = '';
+      renderCategoryTabs();
+      renderMenu();
+    }
+
+    function renderMenu() {
+      const container = document.getElementById('menu-grid');
+      const emptyEl = document.getElementById('menu-empty');
+
+      const filtered = MENU_ITEMS.filter((item) => {
+        const matchCat = activeCategory === 'All' || item.category === activeCategory;
+        const matchSearch =
+          !searchQuery ||
+          item.name.toLowerCase().includes(searchQuery) ||
+          item.description.toLowerCase().includes(searchQuery) ||
+          item.category.toLowerCase().includes(searchQuery);
+        return matchCat && matchSearch;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      container.innerHTML = filtered
+        .map((item) => {
+          const isPizzaOrDeal = item.type === 'pizza' || item.type === 'deal';
+          return `
+          <article class="group bg-cream-pure rounded-3xl overflow-hidden border border-taupe hover:border-tomato shadow-card transition-all flex flex-col">
+            <div class="relative food-img-wrap">
+              <img src="${item.image}" alt="${item.name}" loading="lazy" onerror="handleImgError(this, '${item.name}')" />
+              <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">${renderBadges(item.badges)}</div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-olive block mb-1">${item.category}</span>
+                <h3 class="font-display text-2xl font-bold text-charcoal leading-snug mb-2">${item.name}</h3>
+                <p class="text-xs text-charcoal-light leading-relaxed mb-5">${item.description}</p>
+              </div>
+              <div class="flex items-center justify-between pt-4 border-t border-taupe gap-2">
+                <span class="font-display text-2xl font-bold text-charcoal">${formatAED(item.price)}</span>
+                <div class="flex items-center gap-2">
+                  ${
+                    isPizzaOrDeal
+                      ? `<button
+                          onclick="openCustomModal('${item.id}')"
+                          class="inline-flex items-center gap-1.5 bg-tomato hover:bg-tomato-dark text-white text-[11px] font-bold uppercase tracking-wider px-4 py-2.5 rounded-full transition-colors active:scale-95"
+                        >
+                          <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
+                          Customize
+                        </button>`
+                      : `<button
+                          onclick="quickAdd('${item.id}')"
+                          class="inline-flex items-center gap-1.5 bg-charcoal hover:bg-tomato text-white text-[11px] font-bold uppercase tracking-wider px-4 py-2.5 rounded-full transition-colors active:scale-95"
+                        >
+                          <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                          Add to Cart
+                        </button>`
+                  }
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+        })
+        .join('');
+      lucide.createIcons();
+    }
+
+    function quickAdd(itemId) {
+      const item = MENU_ITEMS.find((i) => i.id === itemId);
+      if (!item) return;
+      addItemToCart({
+        cartKey: item.id,
+        id: item.id,
+        name: item.name,
+        price: item.price,
+        image: item.image,
+        optionsText: '',
+        quantity: 1,
+      });
+    }
+
+    // Customization Modal
+    function openCustomModal(itemId) {
+      const item = MENU_ITEMS.find((i) => i.id === itemId);
+      if (!item) return;
+      modalItem = item;
+      modalQty = 1;
+
+      document.getElementById('custom-modal-title').textContent = item.name;
+      document.getElementById('custom-modal-qty').textContent = '1';
+
+      const isPizza = item.type === 'pizza';
+      document.getElementById('size-section').classList.toggle('hidden', !isPizza);
+      document.getElementById('crust-section').classList.toggle('hidden', item.type === 'simple');
+      document.getElementById('cheese-section').classList.toggle('hidden', item.type === 'simple');
+      document.getElementById('half-section').classList.toggle('hidden', !isPizza);
+      document.getElementById('toppings-section').classList.toggle('hidden', item.type === 'simple');
+
+      // Reset inputs
+      document.querySelector('input[name="pizzaSize"][data-price="0"]').checked = true;
+      document.querySelector('input[name="crust"][value="Classic Hand-Tossed"]').checked = true;
+      document.getElementById('extra-cheese-chk').checked = false;
+      document.getElementById('half-toggle-chk').checked = false;
+      document.getElementById('half-select-wrap').classList.add('hidden');
+      document.querySelectorAll('input[name="topping"]').forEach((c) => (c.checked = false));
+      document.querySelectorAll('input[name="addon"]').forEach((c) => (c.checked = false));
+      document.getElementById('kitchen-notes').value = '';
+
+      recalcModalPrice();
+
+      const modal = document.getElementById('custom-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      lucide.createIcons();
+    }
+
+    function toggleHalfSelect() {
+      const checked = document.getElementById('half-toggle-chk').checked;
+      document.getElementById('half-select-wrap').classList.toggle('hidden', !checked);
+    }
+
+    function adjustModalQty(delta) {
+      modalQty = Math.max(1, modalQty + delta);
+      document.getElementById('custom-modal-qty').textContent = modalQty;
+      recalcModalPrice();
+    }
+
+    function getModalUnitPrice() {
+      if (!modalItem) return 0;
+      let price = modalItem.price;
+      if (modalItem.type === 'pizza') {
+        const sizeEl = document.querySelector('input[name="pizzaSize"]:checked');
+        if (sizeEl) price += Number(sizeEl.dataset.price || 0);
+      }
+      if (modalItem.type !== 'simple') {
+        const crustEl = document.querySelector('input[name="crust"]:checked');
+        if (crustEl) price += Number(crustEl.dataset.price || 0);
+        const cheeseChk = document.getElementById('extra-cheese-chk');
+        if (cheeseChk.checked) price += Number(cheeseChk.dataset.price || 0);
+        document.querySelectorAll('input[name="topping"]:checked').forEach((t) => {
+          price += Number(t.dataset.price || 0);
+        });
+      }
+      document.querySelectorAll('input[name="addon"]:checked').forEach((a) => {
+        price += Number(a.dataset.price || 0);
+      });
+      return Math.max(1, price);
+    }
+
+    function recalcModalPrice() {
+      document.getElementById('custom-modal-total').textContent = formatAED(getModalUnitPrice() * modalQty);
+    }
+
+    function confirmCustomAdd() {
+      if (!modalItem) return;
+      const unitPrice = getModalUnitPrice();
+      const details = [];
+
+      if (modalItem.type === 'pizza') {
+        const sizeEl = document.querySelector('input[name="pizzaSize"]:checked');
+        if (sizeEl) details.push(sizeEl.value);
+      }
+      if (modalItem.type !== 'simple') {
+        const crustEl = document.querySelector('input[name="crust"]:checked');
+        if (crustEl) details.push(crustEl.value);
+        if (document.getElementById('extra-cheese-chk').checked) details.push('Extra Cheese');
+      }
+      if (modalItem.type === 'pizza' && document.getElementById('half-toggle-chk').checked) {
+        const secondHalf = document.getElementById('half-flavor-select').value;
+        details.push(`Half & Half: ${modalItem.name} / ${secondHalf}`);
+      }
+      const toppings = Array.from(document.querySelectorAll('input[name="topping"]:checked')).map((t) => t.value);
+      if (toppings.length) details.push(`Toppings: ${toppings.join(', ')}`);
+
+      const addons = Array.from(document.querySelectorAll('input[name="addon"]:checked')).map((a) => a.value);
+      if (addons.length) details.push(`Add-ons: ${addons.join(', ')}`);
+
+      const notes = document.getElementById('kitchen-notes').value.trim();
+      if (notes) details.push(`Note: ${notes}`);
+
+      const optionsText = details.join(' • ');
+      const cartKey = `${modalItem.id}|${optionsText}`;
+
+      addItemToCart({
+        cartKey,
+        id: modalItem.id,
+        name: modalItem.name,
+        price: unitPrice,
+        image: modalItem.image,
+        optionsText,
+        quantity: modalQty,
+      });
+
+      closeCustomModal();
+    }
+
+    function closeCustomModal() {
+      const modal = document.getElementById('custom-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+      modalItem = null;
+    }
+
+    // Cart Management
+    function addItemToCart(entry) {
+      const existing = cart.find((c) => c.cartKey === entry.cartKey);
+      if (existing) {
+        existing.quantity += entry.quantity;
+      } else {
+        cart.push({ ...entry });
+      }
+      saveCart();
+      updateCartUI();
+      showToast(`Added ${entry.name} to cart`);
+    }
+
+    function changeQty(cartKey, delta) {
+      const idx = cart.findIndex((c) => c.cartKey === cartKey);
+      if (idx === -1) return;
+      cart[idx].quantity += delta;
+      if (cart[idx].quantity <= 0) cart.splice(idx, 1);
+      saveCart();
+      updateCartUI();
+    }
+
+    function removeItem(cartKey) {
+      cart = cart.filter((c) => c.cartKey !== cartKey);
+      saveCart();
+      updateCartUI();
+    }
+
+    function clearCart() {
+      cart = [];
+      saveCart();
+      updateCartUI();
+    }
+
+    function saveCart() {
+      localStorage.setItem('forno_avenue_cart', JSON.stringify(cart));
+    }
+
+    function getCartTotals(orderType = 'delivery') {
+      const subtotal = cart.reduce((sum, i) => sum + i.price * i.quantity, 0);
+      let deliveryFee = 0;
+      if (orderType === 'delivery' && subtotal > 0 && subtotal < CONFIG.freeDeliveryThreshold) {
+        deliveryFee = CONFIG.deliveryFee;
+      }
+      return {
+        subtotal,
+        deliveryFee,
+        grandTotal: subtotal + deliveryFee,
+        totalItems: cart.reduce((sum, i) => sum + i.quantity, 0),
+      };
+    }
+
+    function openCart() {
+      document.getElementById('cart-backdrop').classList.remove('hidden');
+      document.getElementById('cart-drawer').classList.remove('translate-x-full');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCart() {
+      document.getElementById('cart-backdrop').classList.add('hidden');
+      document.getElementById('cart-drawer').classList.add('translate-x-full');
+      document.body.style.overflow = '';
+    }
+
+    function updateCartUI() {
+      const totals = getCartTotals('delivery');
+      document.getElementById('cart-count-badge').textContent = totals.totalItems;
+
+      const progWrap = document.getElementById('delivery-progress-wrap');
+      const progText = document.getElementById('delivery-progress-text');
+      const progBar = document.getElementById('delivery-progress-bar');
+
+      if (totals.subtotal === 0) {
+        progWrap.classList.add('hidden');
+      } else {
+        progWrap.classList.remove('hidden');
+        const pct = Math.min(100, (totals.subtotal / CONFIG.freeDeliveryThreshold) * 100);
+        progBar.style.width = `${pct}%`;
+        if (totals.subtotal >= CONFIG.freeDeliveryThreshold) {
+          progText.innerHTML = '✦ You unlocked <strong class="text-olive">Free Delivery</strong>!';
+        } else {
+          progText.innerHTML = `Add <strong class="text-tomato">${formatAED(CONFIG.freeDeliveryThreshold - totals.subtotal)}</strong> more for Free Delivery`;
+        }
+      }
+
+      const container = document.getElementById('cart-items-container');
+      const footer = document.getElementById('cart-footer');
+
+      if (cart.length === 0) {
+        footer.classList.add('hidden');
+        container.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center py-16">
+            <div class="w-16 h-16 rounded-full bg-cream border border-taupe flex items-center justify-center text-tomato mb-4">
+              <i data-lucide="pizza" class="w-8 h-8"></i>
+            </div>
+            <h4 class="font-display text-2xl text-charcoal mb-1">Your cart is empty</h4>
+            <p class="text-xs text-charcoal-light mb-6 max-w-[220px]">Browse our wood-fired pizzas, garlic bread, and family feasts.</p>
+            <button
+              onclick="closeCart(); document.getElementById('menu').scrollIntoView({behavior:'smooth'});"
+              class="bg-tomato hover:bg-tomato-dark text-white text-xs font-bold uppercase tracking-widest px-6 py-3 rounded-full transition-colors"
+            >
+              Browse Menu
+            </button>
+          </div>
+        `;
+      } else {
+        footer.classList.remove('hidden');
+        container.innerHTML = cart
+          .map((item) => {
+            const safeKey = item.cartKey.replace(/'/g, "\\'");
+            return `
+            <div class="flex gap-3 p-3 rounded-2xl bg-cream border border-taupe">
+              <img src="${item.image}" alt="${item.name}" class="w-16 h-16 rounded-xl object-cover flex-shrink-0" onerror="handleImgError(this, 'Pizza')" />
+              <div class="flex-1 min-w-0">
+                <div class="flex items-start justify-between gap-2">
+                  <h4 class="font-display text-base font-bold text-charcoal leading-tight">${item.name}</h4>
+                  <button onclick="removeItem('${safeKey}')" class="text-charcoal-light hover:text-tomato flex-shrink-0" aria-label="Remove">
+                    <i data-lucide="trash-2" class="w-4 h-4"></i>
+                  </button>
+                </div>
+                <p class="text-[11px] text-charcoal-light">${formatAED(item.price)} each</p>
+                ${item.optionsText ? `<p class="text-[11px] text-olive mt-1 leading-snug">${item.optionsText}</p>` : ''}
+                <div class="flex items-center justify-between mt-2.5">
+                  <div class="inline-flex items-center rounded-full bg-cream-pure border border-taupe">
+                    <button onclick="changeQty('${safeKey}', -1)" class="w-7 h-7 flex items-center justify-center text-charcoal hover:text-tomato font-bold">-</button>
+                    <span class="w-6 text-center text-xs font-bold">${item.quantity}</span>
+                    <button onclick="changeQty('${safeKey}', 1)" class="w-7 h-7 flex items-center justify-center text-charcoal hover:text-tomato font-bold">+</button>
+                  </div>
+                  <span class="text-xs font-bold text-charcoal">${formatAED(item.price * item.quantity)}</span>
+                </div>
+              </div>
+            </div>
+          `;
+          })
+          .join('');
+      }
+
+      document.getElementById('cart-subtotal').textContent = formatAED(totals.subtotal);
+      document.getElementById('cart-delivery-fee').textContent = totals.deliveryFee === 0 ? 'Free' : formatAED(totals.deliveryFee);
+      document.getElementById('cart-total').textContent = formatAED(totals.grandTotal);
+      lucide.createIcons();
+    }
+
+    // Checkout Modal & WhatsApp Message
+    function openCheckoutModal() {
+      if (cart.length === 0) return;
+      closeCart();
+      currentOrderType = 'delivery';
+      document.querySelector('input[name="orderType"][value="delivery"]').checked = true;
+      toggleOrderType('delivery');
+      document.getElementById('checkout-error').classList.add('hidden');
+      const modal = document.getElementById('checkout-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      lucide.createIcons();
+    }
+
+    function closeCheckoutModal() {
+      const modal = document.getElementById('checkout-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function toggleOrderType(type) {
+      currentOrderType = type;
+      document.getElementById('delivery-address-field').classList.toggle('hidden', type !== 'delivery');
+      renderCheckoutSummary();
+    }
+
+    function renderCheckoutSummary() {
+      const totals = getCartTotals(currentOrderType);
+      document.getElementById('checkout-summary-items').innerHTML = cart
+        .map(
+          (i) => `
+          <div class="flex justify-between gap-2">
+            <span>${i.quantity}x ${i.name}${i.optionsText ? ` (${i.optionsText})` : ''}</span>
+            <span class="text-charcoal font-semibold flex-shrink-0">${formatAED(i.price * i.quantity)}</span>
+          </div>
+        `
+        )
+        .join('');
+      document.getElementById('checkout-subtotal').textContent = formatAED(totals.subtotal);
+      document.getElementById('checkout-delivery-fee').textContent = totals.deliveryFee === 0 ? 'Free' : formatAED(totals.deliveryFee);
+      document.getElementById('checkout-total').textContent = formatAED(totals.grandTotal);
+    }
+
+    function buildWhatsAppMessage() {
+      const name = document.getElementById('cust-name').value.trim() || 'Guest';
+      const phone = document.getElementById('cust-phone').value.trim() || 'Not provided';
+      const address = document.getElementById('cust-address').value.trim();
+      const notes = document.getElementById('cust-notes').value.trim();
+      const totals = getCartTotals(currentOrderType);
+
+      const lines = [
+        `*NEW ORDER — ${CONFIG.businessName}*`,
+        `────────────────────────`,
+        `*Customer:* ${name}`,
+        `*Mobile:* ${phone}`,
+        `*Order Type:* ${currentOrderType === 'delivery' ? 'Dubai Delivery' : 'Pickup from Oven'}`,
+      ];
+
+      if (currentOrderType === 'delivery' && address) lines.push(`*Delivery Address:* ${address}`);
+      if (notes) lines.push(`*Special Instructions:* ${notes}`);
+
+      lines.push(`────────────────────────`, `*SELECTED ITEMS:*`);
+      cart.forEach((item) => {
+        lines.push(`• ${item.quantity}x ${item.name} (${formatAED(item.price)} each) = *${formatAED(item.price * item.quantity)}*`);
+        if (item.optionsText) lines.push(`   _${item.optionsText}_`);
+      });
+
+      lines.push(
+        `────────────────────────`,
+        `Subtotal: ${formatAED(totals.subtotal)}`,
+        `Delivery Fee: ${totals.deliveryFee === 0 ? 'Free' : formatAED(totals.deliveryFee)}`,
+        `*GRAND TOTAL: ${formatAED(totals.grandTotal)}*`,
+        `────────────────────────`,
+        `_Sent via ${CONFIG.businessName} Online Ordering (DEMO)_`
+      );
+      return lines.join('\n');
+    }
+
+    function submitWhatsAppOrder(event) {
+      event.preventDefault();
+      const errBox = document.getElementById('checkout-error');
+      const name = document.getElementById('cust-name').value.trim();
+      const phone = document.getElementById('cust-phone').value.trim();
+      const address = document.getElementById('cust-address').value.trim();
+
+      if (!name || !phone) {
+        errBox.textContent = 'Please enter your name and mobile number.';
+        errBox.classList.remove('hidden');
+        return;
+      }
+      if (currentOrderType === 'delivery' && !address) {
+        errBox.textContent = 'Please enter your Dubai delivery address.';
+        errBox.classList.remove('hidden');
+        return;
+      }
+      errBox.classList.add('hidden');
+
+      const msg = buildWhatsAppMessage();
+      const url = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    function copyOrderSummary() {
+      const text = buildWhatsAppMessage();
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast('Order summary copied to clipboard');
+      } catch (e) {
+        showToast('Could not copy automatically');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function openDirectWhatsApp() {
+      const msg = encodeURIComponent(`Ciao ${CONFIG.businessName}! I would like to place or ask about an order.`);
+      window.open(`https://wa.me/${CONFIG.whatsappNumber}?text=${msg}`, '_blank', 'noopener,noreferrer');
+    }
+  </script>
+</body>
+</html>
